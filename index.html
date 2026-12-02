@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,9 @@
     <!-- Google Fonts: Montserrat (заголовки) и Inter (основной текст) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- FontAwesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -16,6 +19,7 @@
     <!-- Основные стили -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
     <!-- Шапка сайта -->
@@ -56,17 +60,20 @@
                 <article class="service-card">
                     <div class="service-card__icon"><i class="fa-solid fa-car"></i></div>
                     <h3 class="service-card__title">Полировка</h3>
-                    <p class="service-card__text">Восстановление блеска и гладкости ЛКП, удаление микроцарапин и голограмм.</p>
+                    <p class="service-card__text">Восстановление блеска и гладкости ЛКП, удаление микроцарапин и
+                        голограмм.</p>
                 </article>
                 <article class="service-card">
                     <div class="service-card__icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
                     <h3 class="service-card__title">Химчистка салона</h3>
-                    <p class="service-card__text">Глубокая очистка сидений, ковров, потолка и пластика от пятен и запахов.</p>
+                    <p class="service-card__text">Глубокая очистка сидений, ковров, потолка и пластика от пятен и
+                        запахов.</p>
                 </article>
                 <article class="service-card">
                     <div class="service-card__icon"><i class="fa-solid fa-shield-halved"></i></div>
                     <h3 class="service-card__title">Керамическое покрытие</h3>
-                    <p class="service-card__text">Долгосрочная защита кузова с гидрофобным эффектом и глубоким блеском.</p>
+                    <p class="service-card__text">Долгосрочная защита кузова с гидрофобным эффектом и глубоким блеском.
+                    </p>
                 </article>
                 <article class="service-card">
                     <div class="service-card__icon"><i class="fa-solid fa-star"></i></div>
@@ -101,14 +108,19 @@
         <div class="container">
             <h2 class="section-title">Записаться на детейлинг</h2>
             <div class="contacts__inner">
-                <form action="#" method="POST" class="form" id="contact-form">
+                <form action="https://api.web3forms.com/submit" method="POST" class="form" id="contact-form">
+                    <input type="hidden" name="access_key" value="005a3f89-15d7-415f-a0a4-2b39648fbbc7">
+                    <input type="hidden" name="subject" value="Новая заявка с сайта Детейлинг">
+                    <input type="hidden" name="from_name" value="Сайт Детейлинг">
                     <div class="form__group">
                         <label class="form__label" for="contact-name">Ваше имя</label>
-                        <input type="text" id="contact-name" name="name" class="form__input" placeholder="Иван Иванов" required>
+                        <input type="text" id="contact-name" name="name" class="form__input" placeholder="Иван Иванов"
+                            required>
                     </div>
                     <div class="form__group">
                         <label class="form__label" for="contact-phone">Телефон</label>
-                        <input type="tel" id="contact-phone" name="phone" class="form__input" placeholder="+7 (___) ___-__-__" required>
+                        <input type="tel" id="contact-phone" name="phone" class="form__input"
+                            placeholder="+7 (___) ___-__-__" required>
                     </div>
                     <div class="form__group">
                         <label class="form__label" for="contact-service">Выберите услугу</label>
@@ -148,4 +160,5 @@
     <script src="js/script.js" defer></script>
 
 </body>
+
 </html>
