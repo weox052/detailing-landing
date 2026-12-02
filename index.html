@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailing Pro — Премиальный детейлинг в Уфе</title>
+
+    <!-- Google Fonts: Montserrat (заголовки) и Inter (основной текст) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="logo">DETAILING<span>PRO</span></a>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+                        <li class="nav__item"><a href="#works" class="nav__link">Работы</a></li>
+                        <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero-секция (первый экран) -->
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Премиальный детейлинг в Уфе</h1>
+                <p class="hero__subtitle">Возвращаем автомобилям заводской блеск</p>
+                <a href="#contacts" class="btn btn--primary">Записаться</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Услуги" -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services__grid">
+                <article class="service-card">
+                    <div class="service-card__icon"><i class="fa-solid fa-car"></i></div>
+                    <h3 class="service-card__title">Полировка</h3>
+                    <p class="service-card__text">Восстановление блеска и гладкости ЛКП, удаление микроцарапин и голограмм.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-card__icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 class="service-card__title">Химчистка салона</h3>
+                    <p class="service-card__text">Глубокая очистка сидений, ковров, потолка и пластика от пятен и запахов.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-card__icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="service-card__title">Керамическое покрытие</h3>
+                    <p class="service-card__text">Долгосрочная защита кузова с гидрофобным эффектом и глубоким блеском.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-card__icon"><i class="fa-solid fa-star"></i></div>
+                    <h3 class="service-card__title">Бронирование окон</h3>
+                    <p class="service-card__text">Установка защитной плёнки на стёкла для безопасности и комфорта.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Наши работы" -->
+    <section class="works" id="works">
+        <div class="container">
+            <h2 class="section-title">Наши работы</h2>
+            <div class="works__grid">
+                <figure class="work-item">
+                    <div class="work-item__image">
+                        <img src="img/car1.jpg" alt="Работа: полировка автомобиля">
+                    </div>
+                </figure>
+                <figure class="work-item">
+                    <div class="work-item__image">
+                        <img src="img/car2.jpg" alt="Работа: керамическое покрытие">
+                    </div>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Контакты" (Запись онлайн) -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Записаться на детейлинг</h2>
+            <div class="contacts__inner">
+                <form action="#" method="POST" class="form" id="contact-form">
+                    <div class="form__group">
+                        <label class="form__label" for="contact-name">Ваше имя</label>
+                        <input type="text" id="contact-name" name="name" class="form__input" placeholder="Иван Иванов" required>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="contact-phone">Телефон</label>
+                        <input type="tel" id="contact-phone" name="phone" class="form__input" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="contact-service">Выберите услугу</label>
+                        <select id="contact-service" name="service" class="form__select" required>
+                            <option value="" disabled selected hidden>Выберите услугу</option>
+                            <option value="polishing">Полировка</option>
+                            <option value="cleaning">Химчистка салона</option>
+                            <option value="ceramic">Керамическое покрытие</option>
+                            <option value="tinting">Бронирование окон</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__copyright">&copy; 2024 DETAILING PRO. Все права защищены.</div>
+                <div class="footer__contacts">
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-label">Телефон</span>
+                        <a href="tel:+79991234567" class="footer__contact-link">+7 (999) 123-45-67</a>
+                    </div>
+                    <div class="footer__contact-item">
+                        <span class="footer__contact-label">Адрес</span>
+                        <span class="footer__contact-link">г. Уфа, ул. Автомобильная, 1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
