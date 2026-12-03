@@ -84,6 +84,26 @@
         </div>
     </section>
 
+    <!-- Секция статистики -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats__grid reveal">
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">лет опыта</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="1500">0</div>
+                    <div class="stat-label">довольных клиентов</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">гарантия качества</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Секция "Наши работы" -->
     <section class="works" id="works">
         <div class="container">
@@ -108,7 +128,7 @@
         <div class="container">
             <h2 class="section-title">Записаться на детейлинг</h2>
             <div class="contacts__inner">
-                <form action="https://api.web3forms.com/submit" method="POST" class="form" id="contact-form">
+                <form class="form" id="contact-form">
                     <input type="hidden" name="access_key" value="005a3f89-15d7-415f-a0a4-2b39648fbbc7">
                     <input type="hidden" name="subject" value="Новая заявка с сайта Детейлинг">
                     <input type="hidden" name="from_name" value="Сайт Детейлинг">
@@ -156,6 +176,12 @@
             </div>
         </div>
     </footer>
+
+    <!-- Плавающая кнопка связи -->
+    <a href="https://t.me/dezzwear" class="float-btn" target="_blank" rel="noopener noreferrer"
+        aria-label="Написать в Telegram">
+        <i class="fa-brands fa-telegram"></i>
+    </a>
 
     <script src="js/script.js" defer></script>
 
